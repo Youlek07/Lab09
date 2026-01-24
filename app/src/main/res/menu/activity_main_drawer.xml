@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:ignore="HardcodedText">
+
+    <item
+        android:id="@+id/nav_table"
+        android:title="Tabela"
+        android:icon="@drawable/tabela"/>
+
+    <item
+        android:id="@+id/nav_form"
+        android:title="Formularz"
+        android:icon="@drawable/form"/>
+
+    <item
+        android:id="@+id/nav_about"
+        android:title="Autor"
+        android:icon="@drawable/about"/>
+
+    <item
+        android:id="@+id/nav_exit"
+        android:title="Exit"
+        android:icon="@drawable/exit"/>
+</menu>
